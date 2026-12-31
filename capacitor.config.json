@@ -1,0 +1,6 @@
+{
+  "appId": "com.cryptoidea.app",
+  "appName": "Crypto Idea",
+  "webDir": "dist",
+  "server": { "androidScheme": "https" }
+}
